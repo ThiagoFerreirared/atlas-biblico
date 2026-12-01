@@ -21,7 +21,7 @@ jobs:
         run: node scripts/validar-genesis1-profundo.mjs
       - name: Auditar fidelidade ao PDF de 42 páginas
         run: node scripts/validar-fidelidade-pdf.mjs
-      - name: Validar acervo auditado e Aulas 25–28 (85 estudos)
+      - name: Validar acervo auditado e Aulas 25–29 (88 estudos)
         run: node scripts/validar-todos-estudos.mjs
       - name: Gerar site
         run: npm run build
@@ -36,6 +36,7 @@ jobs:
           test -f dist/estudos/26/index.html
           test -f dist/estudos/27/index.html
           test -f dist/estudos/28/index.html
+          test -f dist/estudos/29/index.html
           test -f dist/livros/genesis/1/index.html
           test -f dist/livros/genesis/1/31/index.html
           test -f dist/livros/genesis/2/25/index.html

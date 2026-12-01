@@ -71,3 +71,7 @@ Aula 27 (Gênesis 3:20–24) adicionada à extensão editorial das Aulas 25–26
 ## 8. Ampliação para Gênesis 4 e Aula 28 (19/11/2026)
 
 A Aula 28 (Gênesis 4:1–5) integra o acervo suplementar e mantém intactos os 24 registros e 31 debates da auditoria original de 42 páginas. Gênesis 4 foi incorporado integralmente para leitura com atribuição à Bíblia Livre (CC BY 3.0 Brasil), e apenas seus cinco primeiros versículos contam com os seis módulos aprofundados. O total é de 85 versículos aprofundados e 106 disponíveis para leitura, com 57 debates. Essa expansão não reaudita o PDF histórico nem aciona a Vercel.
+
+## 9. Aula 29 e a crítica textual de Gênesis 4:8 (01/12/2026)
+
+A Aula 29 foi incluída no acervo suplementar sem modificar os 24 registros originais e seus 31 debates. O estudo aprofundado passa a 88 versículos e 528 módulos, com 63 debates gerais. A diferença entre o texto massorético de Gênesis 4:8 e versões antigas com 'Vamos ao campo' está documentada como variante, sem alteração silenciosa do texto BLIVRE de leitura. As verificações de fidelidade do PDF continuam limitadas ao instantâneo auditado; os testes gerais incluem a Aula 29. Não houve ação direta na Vercel.
