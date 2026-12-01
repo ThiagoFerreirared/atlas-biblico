@@ -22,6 +22,7 @@ export const coberturaGenesis = [
   {aula:26,capitulo:3,de:16,ate:19,faixa:'3:16–19',tema:'Sofrimento, terra e mortalidade'},
   {aula:27,capitulo:3,de:20,ate:24,faixa:'3:20–24',tema:'Eva, vestes e expulsão do Éden'},
   {aula:28,capitulo:4,de:1,ate:5,faixa:'4:1–5',tema:'Caim, Abel e as ofertas'},
-  {aula:29,capitulo:4,de:6,ate:8,faixa:'4:6–8',tema:'O pecado à porta e o assassinato de Abel'}
+  {aula:29,capitulo:4,de:6,ate:8,faixa:'4:6–8',tema:'O pecado à porta e o assassinato de Abel'},
+  {aula:30,capitulo:4,de:9,ate:12,faixa:'4:9–12',tema:'O sangue de Abel e a sentença de Caim'}
 ];
 export const aulasDoCapitulo=(numero)=>coberturaGenesis.filter(x=>x.capitulo===Number(numero));

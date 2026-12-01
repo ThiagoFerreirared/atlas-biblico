@@ -1,4 +1,4 @@
-// Estudos aprofundados de Gênesis 4. Apenas os versículos já tratados no Atlas.
+// Estudos de Gênesis 4. Somente versículos cobertos pelas aulas publicadas recebem aprofundamento.
 export default {
   "1": {
     "tema": "Nascimento de Caim e a fala de Eva",
@@ -569,6 +569,307 @@ export default {
       "Caim mata Abel no campo.",
       "O instrumento da morte não é especificado.",
       "O versículo possui uma variante antiga bem documentada."
+    ]
+  },
+  "9": {
+    "tema": "Onde está Abel? A pergunta e a responsabilidade fraterna",
+    "passos": [
+      [
+        "Etapa 1",
+        "Deus pergunta pela localização de Abel, nomeando-o como irmão de Caim. A pergunta retoma literariamente o diálogo 'Onde estás?' em Gênesis 3:9."
+      ],
+      [
+        "Etapa 2",
+        "Caim afirma não saber, em contradição ao homicídio narrado em 4:8, e devolve a pergunta sobre sua responsabilidade."
+      ],
+      [
+        "Etapa 3",
+        "Shomer é particípio da raiz shamar, guardar/proteger, utilizada também para o cuidado do Éden em Gênesis 2:15."
+      ],
+      [
+        "Etapa 4",
+        "A formulação destaca responsabilidade pela vítima efetivamente assassinada, não uma regra absoluta segundo a qual cada pessoa deve controlar todas as decisões alheias."
+      ]
+    ],
+    "termos": [
+      [
+        "אָחִיךָ",
+        "achikha",
+        "teu irmão"
+      ],
+      [
+        "שֹׁמֵר",
+        "shomer",
+        "guardador/protetor"
+      ],
+      [
+        "שָׁמַר",
+        "shamar",
+        "guardar/cuidar"
+      ]
+    ],
+    "leituras": [
+      [
+        "Pergunta pedagógica",
+        "O Senhor confronta Caim com a verdade e sua responsabilidade.",
+        "Não explica com certeza todos os motivos da formulação interrogativa."
+      ],
+      [
+        "Evasiva de Caim",
+        "A negativa de conhecimento contradiz o relato anterior.",
+        "Não temos monólogo interior do personagem para reconstruir toda sua motivação."
+      ],
+      [
+        "Ética do próximo",
+        "A palavra guardar permite refletir sobre responsabilidade fraterna.",
+        "O versículo não estabelece dever de controlar todas as ações de terceiros."
+      ]
+    ],
+    "limites": [
+      "Não afirmar que Deus ignorava o local de Abel.",
+      "Não interpretar a pergunta de Caim como resposta legítima que anule o homicídio."
+    ],
+    "historico": [
+      "Comentadores judaicos e cristãos retomam a pergunta sobre o guardador do irmão para desenvolver obrigações éticas.",
+      "O recurso de pergunta divina acompanha a progressão literária de Gênesis 3–4."
+    ],
+    "sintese": [
+      "Caim tenta esquivar-se.",
+      "Deus identifica Abel como irmão de Caim.",
+      "O termo shomer relaciona-se a guardar/proteger."
+    ]
+  },
+  "10": {
+    "tema": "A voz do sangue de Abel clama do solo",
+    "passos": [
+      [
+        "Etapa 1",
+        "Deus pergunta 'Que fizeste?' e anuncia que conhece o homicídio. O sangue é personificado como testemunha da violência diante de Deus."
+      ],
+      [
+        "Etapa 2",
+        "O hebraico usa demei, forma plural 'sangues de', acompanhada de verbo plural tso'aqim, 'estão clamando'."
+      ],
+      [
+        "Etapa 3",
+        "A Mishná Sanhedrin 4:5 e Rashi interpretam o plural como sangue de Abel e de descendentes potenciais, não um registro histórico de filhos de Abel."
+      ],
+      [
+        "Etapa 4",
+        "Outra tradição rabínica o associa a múltiplas feridas; a imagem não afirma que o sangue tenha cordas vocais."
+      ],
+      [
+        "Etapa 5",
+        "Hebreus 12:24 faz comparação teológica explícita entre o sangue de Abel e o de Jesus, em contexto cristão posterior."
+      ]
+    ],
+    "termos": [
+      [
+        "קוֹל",
+        "qol",
+        "voz/clamor"
+      ],
+      [
+        "דְּמֵי",
+        "demei",
+        "sangues de"
+      ],
+      [
+        "צֹעֲקִים",
+        "tso'aqim",
+        "estão clamando"
+      ],
+      [
+        "אֲדָמָה",
+        "adamah",
+        "solo"
+      ]
+    ],
+    "leituras": [
+      [
+        "Personificação do sangue",
+        "A violência se torna denúncia diante de Deus.",
+        "Não significa voz biológica do líquido."
+      ],
+      [
+        "Descendentes potenciais",
+        "A interpretação rabínica estende o dano moral a vidas que poderiam existir.",
+        "Não prova que Abel teve descendentes reais."
+      ],
+      [
+        "Leitura cristã",
+        "Hebreus 12:24 contrapõe o sangue de Cristo ao de Abel.",
+        "A teologia da nova aliança é posterior ao relato de Gênesis."
+      ]
+    ],
+    "limites": [
+      "Não derivar uma doutrina completa do estado dos mortos só do clamor.",
+      "Não apresentar o midrash como afirmação literal do narrador."
+    ],
+    "historico": [
+      "Sanhedrin 4:5 e Rashi apresentam leituras plurais do termo demei.",
+      "Números 35:33 associa sangue derramado e contaminação da terra em legislação posterior."
+    ],
+    "sintese": [
+      "A violência é conhecida por Deus.",
+      "O plural 'sangues' é real no hebraico.",
+      "A personificação expressa clamor por justiça."
+    ]
+  },
+  "11": {
+    "tema": "Caim é maldito em relação ao solo que recebeu o sangue",
+    "passos": [
+      [
+        "Etapa 1",
+        "A palavra arur ('maldito') é dirigida diretamente a Caim, ao contrário de Gênesis 3:17, que dirige a forma expressa da maldição ao solo."
+      ],
+      [
+        "Etapa 2",
+        "A preposição min em min-ha'adamah permite discussões: afastado do solo, amaldiçoado por meio do solo, ou comparativamente."
+      ],
+      [
+        "Etapa 3",
+        "O solo que 'abriu a boca' é personificado como receptor do sangue e participa literariamente do julgamento."
+      ],
+      [
+        "Etapa 4",
+        "A consequência será desenvolvida no versículo seguinte, quando a terra deixa de produzir em favor do agricultor."
+      ]
+    ],
+    "termos": [
+      [
+        "אָרוּר",
+        "arur",
+        "maldito"
+      ],
+      [
+        "מִן",
+        "min",
+        "de/desde, com outros usos"
+      ],
+      [
+        "הָאֲדָמָה",
+        "ha-adamah",
+        "o solo"
+      ],
+      [
+        "פָּצְתָה",
+        "patsetah",
+        "abriu (a boca)"
+      ]
+    ],
+    "leituras": [
+      [
+        "Afastamento da terra",
+        "A maldição inclui perda de estabilidade e do vínculo produtivo com o solo.",
+        "Não fornece coordenadas de exílio."
+      ],
+      [
+        "Leitura comparativa",
+        "Alguns intérpretes entendem 'mais maldito do que o solo'.",
+        "Não existe consenso sobre a função exata de min."
+      ],
+      [
+        "Personificação",
+        "O solo abre a boca para receber sangue.",
+        "Não indica boca literal da terra."
+      ]
+    ],
+    "limites": [
+      "Não igualar a forma gramatical da maldição de Gênesis 3:17 à de 4:11.",
+      "Não afirmar que toda dificuldade agrícola deriva de homicídio específico."
+    ],
+    "historico": [
+      "A NET Bible e a Revised JPS registram diferenças de leitura de min-ha'adamah.",
+      "O contraste narrativo entre solo maldito e humano maldito organiza Gênesis 3–4."
+    ],
+    "sintese": [
+      "A sentença dirige-se a Caim.",
+      "Solo e sangue conectam violência e consequência.",
+      "A tradução da preposição é discutida."
+    ]
+  },
+  "12": {
+    "tema": "A força da terra retirada e a vida de fugitivo e errante",
+    "passos": [
+      [
+        "Etapa 1",
+        "A sentença atinge o trabalho agrícola de Caim: o solo não continuará a lhe dar sua koach, força/capacidade produtiva."
+      ],
+      [
+        "Etapa 2",
+        "Na va-nad é par de som e sentido próximos, traduzido como fugitivo e errante; não descreve mecanicamente todos os locais ou períodos de deslocamento."
+      ],
+      [
+        "Etapa 3",
+        "A Septuaginta grega apresenta leitura associada a gemer e tremer, divergindo da nuance espacial hebraica."
+      ],
+      [
+        "Etapa 4",
+        "A sequência em Gênesis 4:13–16 menciona o temor de Caim, a proteção divina contra homicídio retaliatório e sua partida para Node."
+      ],
+      [
+        "Etapa 5",
+        "O texto não declara que qualquer planta tocada por Caim deixaria de crescer, nem descreve o aspecto do sinal recebido mais adiante."
+      ]
+    ],
+    "termos": [
+      [
+        "כֹּחַ",
+        "koach",
+        "força/capacidade"
+      ],
+      [
+        "עָבַד",
+        "avad",
+        "cultivar/trabalhar"
+      ],
+      [
+        "נָע",
+        "na",
+        "fugitivo, em movimento"
+      ],
+      [
+        "נָד",
+        "nad",
+        "errante"
+      ],
+      [
+        "אֲדָמָה",
+        "adamah",
+        "solo"
+      ]
+    ],
+    "leituras": [
+      [
+        "Instabilidade material",
+        "A terra deixa de oferecer seu vigor produtivo ao lavrador.",
+        "Não implica esterilidade universal."
+      ],
+      [
+        "Exílio e proteção",
+        "A maldição produz temor de violência, mas o sinal impede a morte por quem o encontre.",
+        "A aparência e o mecanismo de proteção do sinal não são descritos."
+      ],
+      [
+        "Tradução antiga",
+        "A Septuaginta usa 'gemendo e tremendo'.",
+        "Difere do movimento errante destacado no texto massorético."
+      ]
+    ],
+    "limites": [
+      "Não antecipar explicação definitiva do sinal de Caim: Aula 31.",
+      "Não afirmar que Caim seria incapaz de parar em qualquer lugar.",
+      "Não converter poesia da terra em agronomia moderna."
+    ],
+    "historico": [
+      "O hebraico na va-nad combina palavras sonoramente semelhantes.",
+      "Versões antigas mostram diferenças interpretativas em Gênesis 4:12."
+    ],
+    "sintese": [
+      "A profissão agrícola de Caim é diretamente atingida.",
+      "A sentença combina perda do sustento e errância.",
+      "Gênesis 4:13–16 desenvolverá julgamento e proteção."
     ]
   }
 };

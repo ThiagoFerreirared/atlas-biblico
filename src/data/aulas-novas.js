@@ -1,4 +1,4 @@
-// Aulas posteriores à auditoria original das 24 aulas.
+// Aulas novas após a auditoria das 24 aulas originais; não modificar aulas.js.
 export const aulasNovas=[
   {
     "numero": 25,
@@ -518,5 +518,109 @@ export const aulasNovas=[
     ],
     "perguntas": [],
     "registro": "Aula 29, Gênesis 4:6–8. A imagem de chatta't rovets, o sentido de se'et e a variante textual 'Vamos ao campo' continuam em investigação (DB-060 a DB-065). Retomadas DB-041, DB-058 e DB-059 não foram declaradas resolvidas. Sem prova ou questionário obrigatório. Próxima: Gênesis 4:9–12."
+  },
+  {
+    "numero": 30,
+    "categoria": "Gênesis",
+    "titulo": "Onde está Abel? Sangue que clama e sentença sobre Caim — Gênesis 4:9–12",
+    "secoes": [
+      {
+        "titulo": "O interrogatório: Onde está Abel, teu irmão?",
+        "texto": "A pergunta divina sobre Abel retoma a estrutura do diálogo com Adão em Gênesis 3:9, mas desta vez confronta a responsabilidade de Caim pela vida do irmão. A resposta 'não sei' contrasta com o assassinato já narrado; o texto não exige ignorância divina."
+      },
+      {
+        "titulo": "Shamar: guardar o jardim e guardar o irmão",
+        "texto": "O particípio shomer pertence à raiz shamar, guardar/proteger, como na ordem de guardar o jardim em Gênesis 2:15. O paralelo é lexical e ético, sem equiparar literalmente cuidado de um jardim e responsabilidade por todas as ações de outra pessoa."
+      },
+      {
+        "titulo": "O sangue de Abel que clama",
+        "texto": "O hebraico apresenta qol demei achikha tso'aqim: voz, 'sangues' de teu irmão e verbo plural clamando. A imagem personifica o sangue como testemunho moral contra o assassino; não pressupõe que líquido tenha voz anatômica."
+      },
+      {
+        "titulo": "Sangues no plural e tradição rabínica",
+        "texto": "A Mishná Sanhedrin 4:5 e Rashi compreendem o plural como sangue de Abel e dos descendentes que poderiam nascer; outra leitura rabínica o relaciona às múltiplas feridas. Isso é recepção interpretativa, não genealogia factual de filhos nascidos de Abel."
+      },
+      {
+        "titulo": "Homicídio, terra e justiça",
+        "texto": "Números 35:33 associa sangue derramado à contaminação da terra num contexto jurídico posterior. O paralelo bíblico é temático; não autoriza legitimar vingança individual nem aplicar automaticamente as penas civis de Israel a outros contextos."
+      },
+      {
+        "titulo": "Maldição de Caim e solo amaldiçoado",
+        "texto": "Gênesis 3:17 declara o solo maldito; Gênesis 4:11 declara Caim maldito em relação ao solo que recebeu sangue do irmão. A preposição min pode ser traduzida como 'do/afastado do' ou comparativamente; trata-se de debate gramatical."
+      },
+      {
+        "titulo": "O solo que abriu a boca",
+        "texto": "O solo é personificado como abrindo a boca para receber sangue. O mesmo solo recebe o sangue, é associado ao clamor e deixa de cooperar produtivamente com o agricultor Caim. Não pressupor boca literal da terra."
+      },
+      {
+        "titulo": "A produtividade negada ao agricultor",
+        "texto": "Koach é força/capacidade e avad refere-se ao trabalho agrícola. Quando Caim cultivar, o solo não continuará a dar sua força a ele. Isso não significa esterilidade biológica universal em toda terra tocada por Caim."
+      },
+      {
+        "titulo": "Na va-nad: fugitivo e errante",
+        "texto": "Na va-nad é par sonoro de termos ligados à instabilidade e ao deslocamento; o hebraico sugere vida errante. A Septuaginta apresenta nuance de gemer e tremer, que deve ser reconhecida como tradução antiga diferente."
+      },
+      {
+        "titulo": "A sentença, o sinal e o que vem depois",
+        "texto": "Gênesis 4:13–16 continua a história com medo de Caim de ser morto e um sinal protetivo dado por Deus. A sentença não autoriza supor que ele nunca mais poderia parar, trabalhar ou residir em qualquer local; o sinal não é descrito fisicamente."
+      },
+      {
+        "titulo": "Abel e Cristo na interpretação de Hebreus",
+        "texto": "Hebreus 12:24 compara o sangue de Jesus ao de Abel. A referência cristológica é posterior e explícita no Novo Testamento, mas não é doutrina de expiação formulada diretamente em Gênesis 4:10."
+      },
+      {
+        "titulo": "Limites arqueológicos e historiográficos",
+        "texto": "Não há achado arqueológico que identifique o campo exato, sangue de Abel ou itinerário de Caim. As imagens de solo, clamor e exílio têm paralelos em literatura religiosa antiga, mas não comprovam a ocorrência histórica."
+      }
+    ],
+    "referencias": [
+      {
+        "referencia": "Gênesis 4:9-12",
+        "texto": "Deus pergunta onde está Abel; Caim nega saber, o sangue do irmão clama do solo e Caim recebe maldição relacionada à terra e à vida errante.",
+        "conexao": "Passagem central da Aula 30."
+      },
+      {
+        "referencia": "Gênesis 3:9",
+        "texto": "O Senhor pergunta ao homem: Onde estás?",
+        "conexao": "Paralelo narrativo da pergunta divina que convoca à responsabilidade."
+      },
+      {
+        "referencia": "Gênesis 2:15",
+        "texto": "O homem é posto no Éden para cultivar e guardar.",
+        "conexao": "Shamar, guardar, relaciona-se lexicalmente à pergunta sobre guardar o irmão."
+      },
+      {
+        "referencia": "Números 35:33",
+        "texto": "Não contaminar a terra com sangue derramado, que a contamina.",
+        "conexao": "Relação moral e jurídica posterior entre sangue e terra."
+      },
+      {
+        "referencia": "Gênesis 3:17",
+        "texto": "O solo é declarado maldito por causa da desobediência do homem.",
+        "conexao": "Contraste entre maldição dirigida ao solo e maldição dirigida a Caim."
+      },
+      {
+        "referencia": "Gênesis 4:2",
+        "texto": "Abel se torna pastor de rebanhos e Caim cultivador do solo.",
+        "conexao": "O agricultor recebe uma sentença sobre a produtividade da terra."
+      },
+      {
+        "referencia": "Gênesis 4:13-16",
+        "texto": "Caim teme pela sobrevivência, recebe um sinal de proteção e parte para Node.",
+        "conexao": "Desdobramento da condição de fugitivo e errante; a natureza física do sinal não é definida."
+      },
+      {
+        "referencia": "Hebreus 12:24",
+        "texto": "O sangue de Jesus na nova aliança é comparado ao de Abel.",
+        "conexao": "Comparação teológica cristã explícita entre os dois sangues."
+      },
+      {
+        "referencia": "Apocalipse 6:9-10",
+        "texto": "Os mártires clamam por justiça na visão do quinto selo.",
+        "conexao": "Conexão temática com clamor das vítimas; gêneros literários diferentes."
+      }
+    ],
+    "perguntas": [],
+    "registro": "Aula 30 (Gênesis 4:9–12), sem questionário. Debate sobre 'sangues', min-ha'adamah e na va-nad permanece aberto (DB-066 a DB-072). Continuação Gênesis 4:13–16."
   }
 ];

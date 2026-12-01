@@ -502,5 +502,114 @@ export const debatesNovos=[
     ],
     "estado": "Em aberto",
     "nota": "Estudado na Aula 29; a evidência textual não encerra as leituras alternativas."
+  },
+  {
+    "id": "DB-066",
+    "titulo": "Sou eu o guardador do meu irmão? Shamar e responsabilidade",
+    "passagens": [
+      [
+        4,
+        9
+      ]
+    ],
+    "origem": [
+      30
+    ],
+    "estado": "Em aberto",
+    "nota": "Investigação iniciada na Aula 30; interpretações distintas devem permanecer identificadas."
+  },
+  {
+    "id": "DB-067",
+    "titulo": "O plural hebraico 'sangues' de Abel",
+    "passagens": [
+      [
+        4,
+        10
+      ]
+    ],
+    "origem": [
+      30
+    ],
+    "estado": "Em aberto",
+    "nota": "Investigação iniciada na Aula 30; interpretações distintas devem permanecer identificadas."
+  },
+  {
+    "id": "DB-068",
+    "titulo": "O sangue que clama: personificação e justiça",
+    "passagens": [
+      [
+        4,
+        10
+      ]
+    ],
+    "origem": [
+      30
+    ],
+    "estado": "Em aberto",
+    "nota": "Investigação iniciada na Aula 30; interpretações distintas devem permanecer identificadas."
+  },
+  {
+    "id": "DB-069",
+    "titulo": "Min-ha'adamah: a maldição de Caim e o solo",
+    "passagens": [
+      [
+        4,
+        11
+      ]
+    ],
+    "origem": [
+      30
+    ],
+    "estado": "Em aberto",
+    "nota": "Investigação iniciada na Aula 30; interpretações distintas devem permanecer identificadas."
+  },
+  {
+    "id": "DB-070",
+    "titulo": "A força do solo e o trabalho de Caim",
+    "passagens": [
+      [
+        4,
+        12
+      ]
+    ],
+    "origem": [
+      30
+    ],
+    "estado": "Em aberto",
+    "nota": "Investigação iniciada na Aula 30; interpretações distintas devem permanecer identificadas."
+  },
+  {
+    "id": "DB-071",
+    "titulo": "Na va-nad: fugitivo e errante e a Septuaginta",
+    "passagens": [
+      [
+        4,
+        12
+      ]
+    ],
+    "origem": [
+      30
+    ],
+    "estado": "Em aberto",
+    "nota": "Investigação iniciada na Aula 30; interpretações distintas devem permanecer identificadas."
+  },
+  {
+    "id": "DB-072",
+    "titulo": "Condenação e proteção de Caim",
+    "passagens": [
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        15
+      ]
+    ],
+    "origem": [
+      30
+    ],
+    "estado": "Em aberto",
+    "nota": "Investigação iniciada na Aula 30; interpretações distintas devem permanecer identificadas."
   }
 ];

@@ -1,4 +1,4 @@
-// Traduções próprias de estudo; textos antigos BLIVRE prevalecem sobre chaves repetidas.
+// Traduções próprias de estudo; referências BLIVRE históricas prevalecem em chaves repetidas.
 export default {
   "Gênesis 3:13": {
     "livro": "Gênesis",
@@ -505,6 +505,99 @@ export default {
       {
         "numero": 22,
         "texto": "Eu, porém, digo a vocês que aquele que se irar contra seu irmão estará sujeito a julgamento; quem insultar seu irmão com desprezo responderá perante o conselho, e quem o chamar por uma expressão gravemente ofensiva estará sujeito ao julgamento divino."
+      }
+    ]
+  },
+  "Gênesis 3:9": {
+    "livro": "Gênesis",
+    "capitulo": 3,
+    "fonte": "Tradução de estudo do Atlas",
+    "versiculos": [
+      {
+        "numero": 9,
+        "texto": "O Senhor Deus chamou o homem e lhe perguntou: Onde estás?"
+      }
+    ]
+  },
+  "Números 35:33": {
+    "livro": "Números",
+    "capitulo": 35,
+    "fonte": "Tradução de estudo do Atlas",
+    "versiculos": [
+      {
+        "numero": 33,
+        "texto": "Não contaminem a terra onde vocês vivem, porque o sangue derramado contamina a terra; e não se pode fazer expiação pela terra, por causa do sangue derramado nela, senão mediante o sangue daquele que o derramou."
+      }
+    ]
+  },
+  "Gênesis 3:17": {
+    "livro": "Gênesis",
+    "capitulo": 3,
+    "fonte": "Tradução de estudo do Atlas",
+    "versiculos": [
+      {
+        "numero": 17,
+        "texto": "Ao homem, Deus disse: Porque deste ouvidos à voz de tua mulher e comeste da árvore da qual eu te havia ordenado que não comesses, maldito é o solo por tua causa. Com sofrimento comerás dele durante todos os dias da tua vida."
+      }
+    ]
+  },
+  "Gênesis 4:2": {
+    "livro": "Gênesis",
+    "capitulo": 4,
+    "fonte": "Tradução de estudo do Atlas",
+    "versiculos": [
+      {
+        "numero": 2,
+        "texto": "Depois, Eva deu à luz Abel, irmão de Caim. Abel tornou-se pastor de rebanhos, enquanto Caim cultivava o solo."
+      }
+    ]
+  },
+  "Gênesis 4:13-16": {
+    "livro": "Gênesis",
+    "capitulo": 4,
+    "fonte": "Tradução de estudo do Atlas",
+    "versiculos": [
+      {
+        "numero": 13,
+        "texto": "Então Caim disse ao Senhor: Minha culpa é grande demais para suportar."
+      },
+      {
+        "numero": 14,
+        "texto": "Hoje me expulsas da face do solo, e ficarei escondido de tua presença. Serei fugitivo e errante pela terra, e qualquer pessoa que me encontrar poderá matar-me."
+      },
+      {
+        "numero": 15,
+        "texto": "Mas o Senhor lhe disse: Não será assim. Quem matar Caim sofrerá vingança sete vezes maior. E o Senhor colocou um sinal em Caim, para que ninguém que o encontrasse o matasse."
+      },
+      {
+        "numero": 16,
+        "texto": "Então Caim saiu da presença do Senhor e habitou na terra de Node, a leste do Éden."
+      }
+    ]
+  },
+  "Hebreus 12:24": {
+    "livro": "Hebreus",
+    "capitulo": 12,
+    "fonte": "Tradução de estudo do Atlas",
+    "versiculos": [
+      {
+        "numero": 24,
+        "texto": "E a Jesus, mediador de uma nova aliança, e ao sangue aspergido, que fala de maneira melhor do que o sangue de Abel."
+      }
+    ]
+  },
+  "Apocalipse 6:9-10": {
+    "livro": "Apocalipse",
+    "capitulo": 6,
+    "fonte": "Tradução de estudo do Atlas",
+    "versiculos": [
+      {
+        "numero": 9,
+        "texto": "Quando o Cordeiro abriu o quinto selo, vi debaixo do altar as almas daqueles que haviam sido mortos por causa da palavra de Deus e do testemunho que mantinham."
+      },
+      {
+        "numero": 10,
+        "texto": "Eles clamavam em alta voz: Até quando, Soberano Senhor, santo e verdadeiro, deixarás de julgar e de fazer justiça pelo nosso sangue contra os habitantes da terra?"
       }
     ]
   }
