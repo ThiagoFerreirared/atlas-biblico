@@ -1,4 +1,4 @@
-// Traduções próprias de estudo; o acervo BLIVRE antigo prevalece nas chaves repetidas.
+// Traduções próprias de estudo; textos antigos BLIVRE prevalecem sobre chaves repetidas.
 export default {
   "Gênesis 3:13": {
     "livro": "Gênesis",
@@ -438,6 +438,73 @@ export default {
       {
         "numero": 35,
         "texto": "Assim, recairá sobre vocês a responsabilidade pelo sangue justo derramado na terra, desde o sangue de Abel, o justo, até o sangue de Zacarias, filho de Baraquias, assassinado entre o santuário e o altar."
+      }
+    ]
+  },
+  "Gênesis 4:5": {
+    "livro": "Gênesis",
+    "capitulo": 4,
+    "fonte": "Tradução de estudo do Atlas",
+    "versiculos": [
+      {
+        "numero": 5,
+        "texto": "Mas para Caim e sua oferta Deus não olhou com favor. Então Caim ficou muito irado, e seu rosto se abateu."
+      }
+    ]
+  },
+  "Gênesis 3:16": {
+    "livro": "Gênesis",
+    "capitulo": 3,
+    "fonte": "Tradução de estudo do Atlas",
+    "versiculos": [
+      {
+        "numero": 16,
+        "texto": "À mulher, Deus disse: Multiplicarei grandemente o sofrimento relacionado à tua gravidez; com dor darás à luz filhos. Teu desejo se voltará para teu marido, e ele dominará sobre ti."
+      }
+    ]
+  },
+  "Tiago 1:14-15": {
+    "livro": "Tiago",
+    "capitulo": 1,
+    "fonte": "Tradução de estudo do Atlas",
+    "versiculos": [
+      {
+        "numero": 14,
+        "texto": "Cada pessoa é tentada quando é atraída e seduzida por seu próprio desejo."
+      },
+      {
+        "numero": 15,
+        "texto": "Então o desejo, depois de conceber, dá à luz o pecado; e o pecado, quando chega à maturidade, produz a morte."
+      }
+    ]
+  },
+  "Gênesis 4:9-10": {
+    "livro": "Gênesis",
+    "capitulo": 4,
+    "fonte": "Tradução de estudo do Atlas",
+    "versiculos": [
+      {
+        "numero": 9,
+        "texto": "Então o Senhor perguntou a Caim: Onde está Abel, teu irmão? Ele respondeu: Não sei. Sou eu o responsável por guardar meu irmão?"
+      },
+      {
+        "numero": 10,
+        "texto": "Deus disse: Que fizeste? A voz do sangue de teu irmão está clamando a mim desde o solo."
+      }
+    ]
+  },
+  "Mateus 5:21-22": {
+    "livro": "Mateus",
+    "capitulo": 5,
+    "fonte": "Tradução de estudo do Atlas",
+    "versiculos": [
+      {
+        "numero": 21,
+        "texto": "Vocês ouviram o que foi dito aos antigos: Não matarás; e quem matar estará sujeito a julgamento."
+      },
+      {
+        "numero": 22,
+        "texto": "Eu, porém, digo a vocês que aquele que se irar contra seu irmão estará sujeito a julgamento; quem insultar seu irmão com desprezo responderá perante o conselho, e quem o chamar por uma expressão gravemente ofensiva estará sujeito ao julgamento divino."
       }
     ]
   }

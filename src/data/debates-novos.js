@@ -412,5 +412,95 @@ export const debatesNovos=[
     ],
     "estado": "Em aberto",
     "nota": "Investigação iniciada na Aula 28; evitar atribuir ao texto motivos não explicitados."
+  },
+  {
+    "id": "DB-060",
+    "titulo": "Gênesis 4:7: se'et, levantar o rosto ou obter aceitação?",
+    "passagens": [
+      [
+        4,
+        7
+      ]
+    ],
+    "origem": [
+      29
+    ],
+    "estado": "Em aberto",
+    "nota": "Estudado na Aula 29; a evidência textual não encerra as leituras alternativas."
+  },
+  {
+    "id": "DB-061",
+    "titulo": "Chatta't rovets: gênero gramatical e a imagem à porta",
+    "passagens": [
+      [
+        4,
+        7
+      ]
+    ],
+    "origem": [
+      29
+    ],
+    "estado": "Em aberto",
+    "nota": "Estudado na Aula 29; a evidência textual não encerra as leituras alternativas."
+  },
+  {
+    "id": "DB-062",
+    "titulo": "Rovets e o acádio rabisu: metáfora ou demonologia?",
+    "passagens": [
+      [
+        4,
+        7
+      ]
+    ],
+    "origem": [
+      29
+    ],
+    "estado": "Em aberto",
+    "nota": "Estudado na Aula 29; a evidência textual não encerra as leituras alternativas."
+  },
+  {
+    "id": "DB-063",
+    "titulo": "O referente de teshuqah e mashal em Gênesis 4:7",
+    "passagens": [
+      [
+        4,
+        7
+      ]
+    ],
+    "origem": [
+      29
+    ],
+    "estado": "Em aberto",
+    "nota": "Estudado na Aula 29; a evidência textual não encerra as leituras alternativas."
+  },
+  {
+    "id": "DB-064",
+    "titulo": "Variante de Gênesis 4:8: 'Vamos ao campo'",
+    "passagens": [
+      [
+        4,
+        8
+      ]
+    ],
+    "origem": [
+      29
+    ],
+    "estado": "Em aberto",
+    "nota": "Estudado na Aula 29; a evidência textual não encerra as leituras alternativas."
+  },
+  {
+    "id": "DB-065",
+    "titulo": "Premeditação, arma e alcance da narrativa do homicídio",
+    "passagens": [
+      [
+        4,
+        8
+      ]
+    ],
+    "origem": [
+      29
+    ],
+    "estado": "Em aberto",
+    "nota": "Estudado na Aula 29; a evidência textual não encerra as leituras alternativas."
   }
 ];

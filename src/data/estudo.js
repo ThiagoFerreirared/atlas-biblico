@@ -6,7 +6,7 @@ import { estudoGenesisInicial } from './curadoria-genesis-1.js';
 import { mapaEditorial } from './mapa-editorial.js';
 
 export { modulos };
-export const TOTAL_ESTUDADOS = 85; // 31 + 25 + 24 + 5 estudados.
+export const TOTAL_ESTUDADOS = 88; // 31 + 25 + 24 + 5 estudados.
 export const TOTAL_LIDOS_DISPONIVEIS = 106; // Gênesis 1–4 completos para leitura (BLIVRE).
 export const totalVersosPorCapitulo = { 1:31, 2:25, 3:24, 4:26 };
 

@@ -1,4 +1,4 @@
-// Aulas novas, sem modificar src/data/aulas.js (instantâneo auditado).
+// Aulas posteriores à auditoria original das 24 aulas.
 export const aulasNovas=[
   {
     "numero": 25,
@@ -424,5 +424,99 @@ export const aulasNovas=[
     ],
     "perguntas": [],
     "registro": "Aula 28, Gênesis 4:1–5. O motivo exato da rejeição da oferta de Caim não é afirmado expressamente. Discussões em aberto DB-053–DB-059; sem questionários obrigatórios. Próxima aula: Gênesis 4:6–8."
+  },
+  {
+    "numero": 29,
+    "categoria": "Gênesis",
+    "titulo": "O pecado à porta e o assassinato de Abel — Gênesis 4:6–8",
+    "secoes": [
+      {
+        "titulo": "Pergunta de Deus e ira de Caim",
+        "texto": "O Senhor pergunta por que Caim está irado e por que seu rosto caiu, retomando diretamente o semblante de Gênesis 4:5. A pergunta pode funcionar pedagogicamente e judicialmente, sem implicar ignorância divina sobre os fatos."
+      },
+      {
+        "titulo": "Charah e a queda do semblante",
+        "texto": "Charah expressa arder de ira; nafelu fanekha é imagem hebraica do semblante abatido. Uma emoção não se identifica automaticamente com um crime. O narrador distingue ira, advertência e assassinato."
+      },
+      {
+        "titulo": "Se'et: levantar o rosto ou obter aceitação?",
+        "texto": "Se'et está ligada à raiz nasa, elevar/levantar. Em 4:7 pode expressar levantar o rosto abatido e/ou ser aceito se agir corretamente. Há discussão linguística sobre a sintaxe, que não precisa ser reduzida a uma única tradução sem explicação."
+      },
+      {
+        "titulo": "O pecado à porta: chatta't, rovets e petach",
+        "texto": "Chatta't significa pecado (e pode significar oferta pelo pecado em outros contextos); rovets é estar agachado; petach, porta. A imagem frequentemente personifica o pecado como animal à espreita. O substantivo feminino chatta't aparece acompanhado de particípio masculino rovets, gerando um problema gramatical real."
+      },
+      {
+        "titulo": "O perigo de transformar um paralelo em prova de demônio",
+        "texto": "A comparação com o acádio rabisu aparece na pesquisa sobre seres que espreitam. O paralelo lexical não prova que Gênesis descreva um demônio identificado. A pesquisa acadêmica discute leituras literárias e demonológicas concorrentes."
+      },
+      {
+        "titulo": "Desejo e domínio retomam o Éden",
+        "texto": "Teshuqah e mashal reaparecem em Gênesis 4:7 próximos um do outro, como em Gênesis 3:16. O referente usual de 'seu desejo' em 4:7 é o pecado, mas a referência exata dos pronomes masculinos é discutida. A semelhança não prova automaticamente que desejo em 3:16 significa dominar."
+      },
+      {
+        "titulo": "A advertência precede o ato",
+        "texto": "A narrativa dá a Caim uma advertência e uma alternativa moral antes do assassinato. Isso permite discutir responsabilidade sem deduzir um sistema filosófico completo sobre livre-arbítrio, graça e predestinação."
+      },
+      {
+        "titulo": "O ataque no campo: qum e harag",
+        "texto": "Caim 'se levanta contra' Abel e o mata. Qum significa erguer-se e, com a preposição contra, expressa hostilidade; harag indica matar. O narrador repete 'seu irmão', destacando a gravidade da violência fraterna. Nenhuma arma é nomeada."
+      },
+      {
+        "titulo": "Gênesis 4:8 e os testemunhos textuais",
+        "texto": "O texto massorético diz 'Caim falou a Abel' sem registrar as palavras; Pentateuco Samaritano, Septuaginta, tradição siríaca e Vulgata preservam 'Vamos ao campo'. O convite pode ter sido perdido em uma transmissão ou adicionado para completar o diálogo. Não atribuir decisão conclusiva a fragmentos incompletos do Mar Morto."
+      },
+      {
+        "titulo": "Solo, sangue e responsabilidade fraterna",
+        "texto": "O campo onde Abel morre ganha ressonância em Gênesis 4:9–10 quando o sangue clama do solo. Não afirmar que o campo era propriedade exclusiva de Caim nem reconstruir arma ou duração da preparação."
+      },
+      {
+        "titulo": "Antigo Oriente Próximo e prudência arqueológica",
+        "texto": "O vocabulário do pecado à porta pode ser comparado a imagens mesopotâmicas, mas não existe achado arqueológico demonstrando a porta específica ou o campo do crime. Os contextos sociais e literários são pertinentes, sem comprovação histórica do episódio."
+      },
+      {
+        "titulo": "A ira, o homicídio e releituras cristãs",
+        "texto": "Tiago 1:14–15 mostra desejo, pecado e morte como encadeamento moral; Mateus 5:21–22 aprofunda a ética do homicídio e da hostilidade; 1 João 3:11–12 nomeia Caim como exemplo contrário ao amor fraternal. São textos de contextos posteriores, não transcrições da conversa original."
+      }
+    ],
+    "referencias": [
+      {
+        "referencia": "Gênesis 4:6-8",
+        "texto": "Deus questiona a ira de Caim, adverte sobre o pecado à porta e sobre a possibilidade de dominá-lo; Caim mata Abel no campo.",
+        "conexao": "Texto principal da Aula 29, com variante textual documentada em Gênesis 4:8."
+      },
+      {
+        "referencia": "Gênesis 4:5",
+        "texto": "Caim ficou irado e teve o rosto abatido após a rejeição da oferta.",
+        "conexao": "Antecedente narrativo imediato da pergunta divina."
+      },
+      {
+        "referencia": "Gênesis 3:16",
+        "texto": "Desejo da mulher pelo marido e domínio masculino aparecem na sentença.",
+        "conexao": "Paralelo lexical teshuqah/mashal, não identidade de contextos."
+      },
+      {
+        "referencia": "Tiago 1:14-15",
+        "texto": "O desejo desordenado pode conduzir ao pecado e à morte.",
+        "conexao": "Conexão moral posterior, não citação literal de Gênesis 4."
+      },
+      {
+        "referencia": "Gênesis 4:9-10",
+        "texto": "Deus pergunta por Abel, e seu sangue clama do solo.",
+        "conexao": "Desdobramento narrativo que associa homicídio, fraternidade e solo."
+      },
+      {
+        "referencia": "Mateus 5:21-22",
+        "texto": "Jesus aprofunda a proibição de matar e adverte contra hostilidade e insultos.",
+        "conexao": "Conexão ética posterior sobre ira e homicídio."
+      },
+      {
+        "referencia": "1 João 3:11-12",
+        "texto": "João contrasta o amor fraternal com as obras más e o assassinato cometido por Caim.",
+        "conexao": "Leitura moral cristã posterior com menção nominal de Caim."
+      }
+    ],
+    "perguntas": [],
+    "registro": "Aula 29, Gênesis 4:6–8. A imagem de chatta't rovets, o sentido de se'et e a variante textual 'Vamos ao campo' continuam em investigação (DB-060 a DB-065). Retomadas DB-041, DB-058 e DB-059 não foram declaradas resolvidas. Sem prova ou questionário obrigatório. Próxima: Gênesis 4:9–12."
   }
 ];

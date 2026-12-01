@@ -1,4 +1,4 @@
-// Aula 28: somente Gênesis 4:1–5 tem aprofundamento; o restante do capítulo é leitura.
+// Estudos aprofundados de Gênesis 4. Apenas os versículos já tratados no Atlas.
 export default {
   "1": {
     "tema": "Nascimento de Caim e a fala de Eva",
@@ -332,6 +332,243 @@ export default {
       "Deus não demonstra favor a Caim e sua oferta.",
       "A razão ritual exata não é especificada.",
       "Caim reage com ira e rosto abatido."
+    ]
+  },
+  "6": {
+    "tema": "A pergunta de Deus sobre a ira e o rosto abatido",
+    "passos": [
+      [
+        "Etapa 1",
+        "A pergunta de Deus retoma precisamente a ira e a queda do semblante de 4:5. A forma interrogativa permite interpretação pedagógica e judicial, sem afirmar ignorância divina."
+      ],
+      [
+        "Etapa 2",
+        "Charah denota a ira intensa, imagem de algo que arde, e nafelu fanekha representa o rosto caído de Caim."
+      ],
+      [
+        "Etapa 3",
+        "O texto diferencia ira, advertência e ação assassina, sem afirmar que toda emoção de tristeza ou irritação equivale a homicídio."
+      ],
+      [
+        "Etapa 4",
+        "O ensinamento de Jesus em Mateus 5:21–22 relaciona hostilidade contra o irmão à responsabilidade moral, mas pertence a contexto posterior."
+      ]
+    ],
+    "termos": [
+      [
+        "חָרָה",
+        "charah",
+        "arder de ira"
+      ],
+      [
+        "נָפְלוּ פָנֶיךָ",
+        "nafelu fanekha",
+        "teu rosto caiu"
+      ],
+      [
+        "מַדּוּעַ",
+        "maddua",
+        "por que"
+      ]
+    ],
+    "leituras": [
+      [
+        "Pergunta pedagógica",
+        "O discurso convida Caim a reconhecer seu estado interior.",
+        "O texto não declara explicitamente uma intenção pedagógica como única função."
+      ],
+      [
+        "Pergunta de confronto",
+        "A fala divina confronta a disposição de Caim.",
+        "Não significa que Deus desconhecesse a condição de Caim."
+      ]
+    ],
+    "limites": [
+      "Não dizer que sentir raiva automaticamente equivale a matar.",
+      "Não atribuir a Caim uma doença ou diagnóstico psicológico."
+    ],
+    "historico": [
+      "A pergunta divina lembra o diálogo com Adão em Gênesis 3, mas possui contexto próprio.",
+      "O uso de metáforas corporais para estados emocionais é comum na poesia e narrativa hebraica."
+    ],
+    "sintese": [
+      "Deus pergunta sobre a ira antes do crime.",
+      "O semblante caído é retomado de 4:5.",
+      "Ira e assassinato aparecem em momentos distintos."
+    ]
+  },
+  "7": {
+    "tema": "Se'et, chatta't rovets e domínio do pecado",
+    "passos": [
+      [
+        "Etapa 1",
+        "Se'et, ligado a nasa ('levantar'), pode indicar levantar o rosto e/ou aceitação moral, associada à possibilidade de agir corretamente."
+      ],
+      [
+        "Etapa 2",
+        "Chatta't ('pecado') aparece com rovets ('agachado') e petach ('entrada'): imagem de ameaça à porta que muitos leem como animal à espreita."
+      ],
+      [
+        "Etapa 3",
+        "Chatta't é gramaticalmente feminino e rovets está no masculino, situação debatida por Ibn Ezra e comentaristas modernos; uma leitura propõe personificação."
+      ],
+      [
+        "Etapa 4",
+        "A associação com o acádio rabisu é hipótese cultural real, mas não prova uma entidade demoníaca específica em Gênesis."
+      ],
+      [
+        "Etapa 5",
+        "Teshuqah e mashal retomam Gênesis 3:16; o pecado é o referente mais comum, mas as ambiguidades pronominais permanecem debatidas."
+      ],
+      [
+        "Etapa 6",
+        "A exigência de dominar o pecado representa advertência moral sem provar sozinha uma teoria exaustiva de livre-arbítrio."
+      ]
+    ],
+    "termos": [
+      [
+        "שְׂאֵת",
+        "se'et",
+        "elevação ou aceitação"
+      ],
+      [
+        "חַטָּאת",
+        "chatta't",
+        "pecado"
+      ],
+      [
+        "רֹבֵץ",
+        "rovets",
+        "agachado/à espreita"
+      ],
+      [
+        "פֶּתַח",
+        "petach",
+        "entrada/porta"
+      ],
+      [
+        "תְּשׁוּקָה",
+        "teshuqah",
+        "desejo"
+      ],
+      [
+        "מָשַׁל",
+        "mashal",
+        "dominar"
+      ]
+    ],
+    "leituras": [
+      [
+        "Pecado como fera",
+        "A imagem apresenta o pecado como ameaça agachada junto à porta.",
+        "Não significa que o narrador identifique um animal físico."
+      ],
+      [
+        "Hipótese demonológica",
+        "Alguns relacionam rovets ao acádio rabisu.",
+        "O paralelo lexical não prova que a palavra nomeie um demônio no versículo."
+      ],
+      [
+        "Leituras do pronome",
+        "O referente mais comum para 'seu desejo' é o pecado personificado.",
+        "O masculino gramatical e a estrutura permitem debates sintáticos alternativos."
+      ]
+    ],
+    "limites": [
+      "Não resolver o debate de teshuqah em Gênesis 3:16 apenas por Gênesis 4:7.",
+      "Não converter a hipótese rabisu em fato histórico.",
+      "Não definir a advertência como doutrina sistemática completa de liberdade ou graça."
+    ],
+    "historico": [
+      "NET Bible e Ibn Ezra documentam o problema gramatical do particípio masculino com chatta't feminino.",
+      "A investigação sobre o acádio rabisu na pesquisa de demonologia do Oriente Próximo recomenda distinguir cognatos de identificação histórica."
+    ],
+    "sintese": [
+      "Deus oferece um caminho de ação correta.",
+      "O pecado é apresentado à espreita.",
+      "O texto enfatiza responsabilidade moral e contém ambiguidades linguísticas reais."
+    ]
+  },
+  "8": {
+    "tema": "O primeiro homicídio e a variante 'Vamos ao campo'",
+    "passos": [
+      [
+        "Etapa 1",
+        "O texto massorético registra que Caim falou ao irmão, sem reproduzir sua fala, e em seguida diz que no campo ele se levantou contra Abel e o matou."
+      ],
+      [
+        "Etapa 2",
+        "Pentateuco Samaritano, Septuaginta, Peshitta e tradição latina preservam a fala adicional 'Vamos ao campo'; os críticos discutem perda e acréscimo na transmissão."
+      ],
+      [
+        "Etapa 3",
+        "A variante deve aparecer em nota explícita, não introduzida silenciosamente como se fosse o único texto hebraico recebido."
+      ],
+      [
+        "Etapa 4",
+        "Qum ('erguer-se') na construção contra alguém descreve agressão; harag significa matar. A palavra 'irmão' é repetida para destacar a violência fraterna."
+      ],
+      [
+        "Etapa 5",
+        "O texto não identifica a arma utilizada ou o tempo exato de premeditação."
+      ],
+      [
+        "Etapa 6",
+        "Gênesis 4:9–10 apresenta a resposta divina e o sangue de Abel clamando do solo, ampliando o tema de responsabilidade."
+      ]
+    ],
+    "termos": [
+      [
+        "קוּם",
+        "qum",
+        "levantar-se"
+      ],
+      [
+        "הָרַג",
+        "harag",
+        "matar"
+      ],
+      [
+        "אָח",
+        "ach",
+        "irmão"
+      ],
+      [
+        "שָׂדֶה",
+        "sadeh",
+        "campo"
+      ]
+    ],
+    "leituras": [
+      [
+        "Leitura massorética",
+        "Caim fala ao irmão, mas o discurso não é transcrito.",
+        "A ausência das palavras pode ser um texto abreviado por transmissão."
+      ],
+      [
+        "Leitura expandida",
+        "Vários testemunhos antigos preservam o convite ao campo.",
+        "Pode representar texto antigo preservado ou explicitação posterior."
+      ],
+      [
+        "Premeditação",
+        "O convite da leitura longa pode sugerir um encontro intencional no campo.",
+        "Não autoriza inventar arma, duração do plano ou palavras adicionais."
+      ]
+    ],
+    "limites": [
+      "Não declarar que os Manuscritos do Mar Morto resolveram a variante de 4:8.",
+      "Não afirmar que o campo era de Caim ou que ele usou pedra ou enxada.",
+      "Não identificar a variante como corrupção comprovada de um lado."
+    ],
+    "historico": [
+      "A crítica textual compara texto massorético, Pentateuco Samaritano, Septuaginta, tradição siríaca e latina.",
+      "O contraste entre solo trabalhado e sangue derramado prepara Gênesis 4:10."
+    ],
+    "sintese": [
+      "Caim mata Abel no campo.",
+      "O instrumento da morte não é especificado.",
+      "O versículo possui uma variante antiga bem documentada."
     ]
   }
 };
