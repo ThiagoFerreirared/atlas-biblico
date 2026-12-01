@@ -4,9 +4,9 @@ import { textoGenesis } from '../src/data/texto-genesis.js';
 import { aulas } from '../src/data/catalogo-aulas.js';
 import { gerarConteudoDoVersiculo, possuiEstudo } from '../src/data/estudo.js';
 
-assert.equal(aulas.length,29,'Acervo deve manter todas as 24 aulas');
+assert.equal(aulas.length,30,'Acervo deve manter todas as 24 aulas');
 let count=0;
-for(const [c,n] of [[1,31],[2,25],[3,24],[4,8]]){
+for(const [c,n] of [[1,31],[2,25],[3,24],[4,12]]){
   assert.equal(Object.keys(estudosAprofundados[c]).length,n,'Quantidade de estudos errada em Gênesis '+c);
   for(let v=1;v<=n;v++){
     const d=obterAprofundamento(c,v);
@@ -23,7 +23,7 @@ for(const [c,n] of [[1,31],[2,25],[3,24],[4,8]]){
     count++;
   }
 }
-for(let v=9;v<=26;v++)assert.equal(obterAprofundamento(4,v),null,'Não criar estudo antes da aula: Gênesis 4:'+v);
+for(let v=13;v<=26;v++)assert.equal(obterAprofundamento(4,v),null,'Não criar estudo antes da aula: Gênesis 4:'+v);
 assert.equal(textoGenesis[4].length,26,'O capítulo 4 deve estar completo para leitura.');
-assert.equal(count,88);
-console.log('OK: Aulas 1–24 intactas, Aulas 25–29 integradas; 88 estudos aprofundados, 528 módulos, 106 versículos de leitura.');
+assert.equal(count,92);
+console.log('OK: Aulas 1–24 intactas, Aulas 25–30 integradas; 92 estudos aprofundados, 552 módulos, 106 versículos de leitura.');
